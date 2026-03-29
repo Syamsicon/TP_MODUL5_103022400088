@@ -7,5 +7,8 @@ class main
     {
         HaloGeneric halo = new HaloGeneric();
         halo.SapaUser("Syamsi Ali M.");
+
+        DataGeneric<string> t = new DataGeneric<string>("103022400088");
+        t.printData();
     }
 }

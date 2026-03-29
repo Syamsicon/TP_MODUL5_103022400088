@@ -1,13 +1,24 @@
+<<<<<<< HEAD
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.AssemblyInfoInputs.cache
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.AssemblyInfo.cs
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.csproj.CoreCompileInputs.cache
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.sourcelink.json
+=======
+>>>>>>> generic-class
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\bin\Debug\net8.0\TP_MODUL5_103022400088.exe
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\bin\Debug\net8.0\TP_MODUL5_103022400088.deps.json
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\bin\Debug\net8.0\TP_MODUL5_103022400088.runtimeconfig.json
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\bin\Debug\net8.0\TP_MODUL5_103022400088.dll
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\bin\Debug\net8.0\TP_MODUL5_103022400088.pdb
+<<<<<<< HEAD
+=======
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.AssemblyInfoInputs.cache
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.AssemblyInfo.cs
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.csproj.CoreCompileInputs.cache
+C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.sourcelink.json
+>>>>>>> generic-class
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.dll
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\refint\TP_MODUL5_103022400088.dll
 C:\Users\syams\OneDrive\Documents\kuliah\KPL TP\TP_MODUL5_103022400088\TP_MODUL5_103022400088\obj\Debug\net8.0\TP_MODUL5_103022400088.pdb
