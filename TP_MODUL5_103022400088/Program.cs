@@ -1,2 +1,11 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+using TP_MODUL5_103022400088;
+
+class main 
+{
+    public static void Main(string[] args) 
+    {
+        HaloGeneric halo = new HaloGeneric();
+        halo.SapaUser("Syamsi Ali M.");
+    }
+}

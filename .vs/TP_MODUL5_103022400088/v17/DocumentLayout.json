@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{94C25ACB-7920-4590-971B-503868736015}|TP_MODUL5_103022400088\\TP_MODUL5_103022400088.csproj|c:\\users\\syams\\onedrive\\documents\\kuliah\\kpl tp\\tp_modul5_103022400088\\tp_modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{94C25ACB-7920-4590-971B-503868736015}|TP_MODUL5_103022400088\\TP_MODUL5_103022400088.csproj|solutionrelative:tp_modul5_103022400088\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C25ACB-7920-4590-971B-503868736015}|TP_MODUL5_103022400088\\TP_MODUL5_103022400088.csproj|c:\\users\\syams\\onedrive\\documents\\kuliah\\kpl tp\\tp_modul5_103022400088\\tp_modul5_103022400088\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C25ACB-7920-4590-971B-503868736015}|TP_MODUL5_103022400088\\TP_MODUL5_103022400088.csproj|solutionrelative:tp_modul5_103022400088\\halogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HaloGeneric.cs",
+              "DocumentMoniker": "C:\\Users\\syams\\OneDrive\\Documents\\kuliah\\KPL TP\\TP_MODUL5_103022400088\\TP_MODUL5_103022400088\\HaloGeneric.cs",
+              "RelativeDocumentMoniker": "TP_MODUL5_103022400088\\HaloGeneric.cs",
+              "ToolTip": "C:\\Users\\syams\\OneDrive\\Documents\\kuliah\\KPL TP\\TP_MODUL5_103022400088\\TP_MODUL5_103022400088\\HaloGeneric.cs",
+              "RelativeToolTip": "TP_MODUL5_103022400088\\HaloGeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:07:25.828Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,9 +42,10 @@
               "RelativeDocumentMoniker": "TP_MODUL5_103022400088\\Program.cs",
               "ToolTip": "C:\\Users\\syams\\OneDrive\\Documents\\kuliah\\KPL TP\\TP_MODUL5_103022400088\\TP_MODUL5_103022400088\\Program.cs",
               "RelativeToolTip": "TP_MODUL5_103022400088\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-29T13:59:33.288Z",
+              "IsPinned": true,
               "EditorCaption": ""
             }
           ]
